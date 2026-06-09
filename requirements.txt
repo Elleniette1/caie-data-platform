@@ -1,0 +1,11 @@
+pandas
+numpy
+pytest
+huggingface_hub<1.0.0
+transformers<5.0.0
+torchvision
+scrapy
+docling
+gmft
+pypdfium2
+git+https://github.com/conjuncts/gmft_pymupdf.git
