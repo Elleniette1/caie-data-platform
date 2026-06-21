@@ -8,4 +8,3 @@ scrapy
 docling
 gmft
 pypdfium2
-git+https://github.com/conjuncts/gmft_pymupdf.git
